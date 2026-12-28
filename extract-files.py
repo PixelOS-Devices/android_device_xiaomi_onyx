@@ -273,6 +273,8 @@ blob_fixups: blob_fixups_user_type = {
             'android.media.audio.common.types-V4-cpp.so',
             'android.media.audio.common.types-V6-cpp.so'
     ),
+    'vendor/bin/hw/vendor.qti.media.c2@1.0-service': blob_fixup()
+        .sig_replace('00 2A 80 52', '00 2C 80 52'),
     'vendor/bin/system_dlkm_modprobe.sh': blob_fixup()
         .regex_replace(
             r'for kernel_ver_dir in \$\{system_dlkm_dir\}/\*;',
